@@ -9,7 +9,7 @@
 
 [GitHub](https://github.com/Krishnadev-cmd) &nbsp;·&nbsp; [Portfolio](https://krishnadevportfolio.netlify.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/krishnadev2263/) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/Krishnadev_2003/) &nbsp;·&nbsp; [Resume](https://drive.google.com/file/d/1xQUV55womg2LMQSV_e-OiZs6VQwEabF5/view)
 
-<img src="https://img.shields.io/badge/Claude_Certified_Architect-Foundations-1C1C1C?style=for-the-badge&logo=claude&logoColor=D97757&labelColor=1C1C1C&color=B59A5F" alt="Claude Certified Architect, Foundations, from Anthropic" />
+<img src="https://img.shields.io/badge/Claude_Certified_Architect-Foundations-1F6FEB?style=for-the-badge&logo=claude&logoColor=D97757&labelColor=161B22&color=1F6FEB" alt="Claude Certified Architect, Foundations, from Anthropic" />
 
 </div>
 
