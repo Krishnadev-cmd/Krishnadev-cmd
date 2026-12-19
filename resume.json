@@ -1,0 +1,104 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Krishnadev M",
+    "label": "Generative AI Engineer",
+    "summary": "I build RAG systems and LLM services for fintech, and take them from prototype to production.",
+    "url": "https://krishnadevportfolio.netlify.app/",
+    "location": { "region": "Kerala", "countryCode": "IN" },
+    "profiles": [
+      { "network": "GitHub", "username": "Krishnadev-cmd", "url": "https://github.com/Krishnadev-cmd" },
+      { "network": "LinkedIn", "username": "krishnadev2263", "url": "https://www.linkedin.com/in/krishnadev2263/" },
+      { "network": "LeetCode", "username": "Krishnadev_2003", "url": "https://leetcode.com/u/Krishnadev_2003/" }
+    ]
+  },
+  "work": [
+    {
+      "position": "Generative AI Engineer",
+      "location": "Kerala, India",
+      "startDate": "2025-12",
+      "highlights": [
+        "Integrated LLMs into fintech applications through AI gateways, giving secure, centralized model access.",
+        "Developed and deployed a RAG system over enterprise documents, increasing retrieval speed for financial clients by 18%.",
+        "Worked in Agile sprints with cross-functional teams, improving response rate and latency by 20%.",
+        "Built serverless GenAI services on AWS Lambda for scalable, cost-efficient LLM workflows."
+      ]
+    },
+    {
+      "name": "Fellowship.ai",
+      "position": "Data Science Intern",
+      "location": "Remote (London)",
+      "startDate": "2024-10",
+      "endDate": "2024-12",
+      "highlights": [
+        "Built a causal inference solution for a real-world warehouse problem, identifying cause-and-effect links between inventory products.",
+        "Built the machine learning logic for the project, reducing wait time by 20%.",
+        "Collaborated with a globally distributed team through Agile Scrum ceremonies."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "College of Engineering Vadakara",
+      "area": "Computer Science",
+      "studyType": "Bachelor of Engineering",
+      "endDate": "2025-05",
+      "location": "Calicut, Kerala"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Claude Certified Architect – Foundations",
+      "issuer": "Anthropic",
+      "summary": "Building production systems with Claude Code, Agent SDK, Claude API and MCP."
+    }
+  ],
+  "skills": [
+    { "name": "Generative AI", "keywords": ["LLMs", "RAG", "LangChain", "LangGraph", "MCP", "Guardrails", "Telemetry", "AI gateways"] },
+    { "name": "Programming languages", "keywords": ["Python", "C", "C++", "JavaScript"] },
+    { "name": "Deep learning", "keywords": ["TensorFlow", "PyTorch", "Computer Vision", "Natural Language Processing"] },
+    { "name": "Machine learning and data science", "keywords": ["scikit-learn", "Data Analysis", "Pandas", "NumPy", "PySpark", "Causal inference"] },
+    { "name": "Full-stack and web", "keywords": ["HTML", "Tailwind CSS", "Next.js", "React.js", "Node.js", "FastAPI"] },
+    { "name": "Databases", "keywords": ["MySQL", "MongoDB", "PostgreSQL", "Supabase"] },
+    { "name": "DevOps and tools", "keywords": ["Git", "GitHub", "Docker", "AWS", "AWS Lambda"] }
+  ],
+  "projects": [
+    {
+      "name": "MarketOps",
+      "startDate": "2026-08",
+      "description": "Compliance-first platform for publishing marketing content across LinkedIn and the web.",
+      "highlights": [
+        "Dual-authorization approvals, version locking, pre-publish checks and immutable audit logs.",
+        "Blocks restricted terminology across four validation gates."
+      ],
+      "keywords": ["FastAPI", "Next.js"],
+      "url": "https://marketing-ops-frontend.vercel.app/",
+      "repository": "https://github.com/Krishnadev-cmd/MarketingOps"
+    },
+    {
+      "name": "Scheme-Saathi",
+      "startDate": "2026-10",
+      "description": "Multilingual conversational AI that helps citizens find Indian government schemes, check eligibility, understand required documents and reach official applications.",
+      "highlights": [
+        "22+ schemes across 3 languages on Telegram and WhatsApp.",
+        "Daily backend pipeline monitors official portals for new schemes and deadlines."
+      ],
+      "keywords": ["LLMs", "Telegram", "WhatsApp", "Data pipeline"],
+      "url": "https://scheme-saathi-xi.vercel.app/",
+      "repository": "https://github.com/Krishnadev-cmd/scheme-saathi"
+    },
+    {
+      "name": "Casual Competitor",
+      "startDate": "2025-07",
+      "description": "Causal inference platform using Microsoft DoWhy to analyze warehouse databases and operational data.",
+      "highlights": [
+        "Automated causal analysis workflows that identify cause-and-effect relationships in warehouse datasets.",
+        "Turns findings into data-driven recommendations for operations."
+      ],
+      "keywords": ["Python", "DoWhy", "Streamlit"],
+      "url": "https://casual-competitor-susbk7aqfls5uxswyrp2qz.streamlit.app/",
+      "repository": "https://github.com/Krishnadev-cmd/Casual-Competitor"
+    }
+  ],
+  "meta": { "canonical": "https://github.com/Krishnadev-cmd/Krishnadev-cmd/blob/main/resume.json", "lastModified": "2026-12-20" }
+}

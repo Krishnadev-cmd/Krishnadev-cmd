@@ -1,0 +1,38 @@
+# Krishnadev M
+
+> Generative AI Engineer in Kerala, India. Builds RAG systems and LLM services for fintech, and takes them from prototype to production. Claude Certified Architect – Foundations (Anthropic).
+
+Structured data: [resume.json](resume.json) follows the JSON Resume schema (https://jsonresume.org/schema).
+
+## Experience
+
+- Generative AI Engineer, Dec 2025 – present: integrated LLMs into fintech applications through AI gateways; built a RAG system over enterprise documents with 18% faster retrieval for financial clients; improved response rate and latency by 20% in Agile sprints; built serverless GenAI services on AWS Lambda.
+- Data Science Intern, Fellowship.ai (remote, London), Oct – Dec 2024: built a causal inference solution for a warehouse; machine learning logic that reduced wait time by 20%.
+
+## Education and certification
+
+- Bachelor of Engineering in Computer Science, College of Engineering Vadakara, Calicut, Kerala, May 2025.
+- Claude Certified Architect – Foundations, Anthropic: production systems with Claude Code, Agent SDK, Claude API and MCP.
+
+## Skills
+
+- Generative AI: LLMs, RAG, LangChain, LangGraph, MCP, Guardrails, Telemetry, AI gateways
+- Languages: Python, C, C++, JavaScript
+- ML and data: TensorFlow, PyTorch, Computer Vision, NLP, scikit-learn, Pandas, NumPy, PySpark, causal inference
+- Web: HTML, Tailwind CSS, Next.js, React.js, Node.js, FastAPI
+- Databases: MySQL, MongoDB, PostgreSQL, Supabase
+- DevOps: Git, GitHub, Docker, AWS, AWS Lambda
+
+## Projects
+
+- [MarketOps](https://github.com/Krishnadev-cmd/MarketingOps) (Aug 2026, [live](https://marketing-ops-frontend.vercel.app/)): compliance-first marketing publishing platform with dual approvals, version locking, four validation gates and immutable audit logs. FastAPI, Next.js.
+- [Scheme-Saathi](https://github.com/Krishnadev-cmd/scheme-saathi) (Oct 2026, [live](https://scheme-saathi-xi.vercel.app/)): multilingual assistant on Telegram and WhatsApp matching citizens to 22+ Indian government schemes in 3 languages, with a daily pipeline tracking new schemes and deadlines.
+- [Casual Competitor](https://github.com/Krishnadev-cmd/Casual-Competitor) (Jul 2025, [live](https://casual-competitor-susbk7aqfls5uxswyrp2qz.streamlit.app/)): causal inference platform built on Microsoft DoWhy for warehouse and operational data.
+
+## Links
+
+- GitHub: https://github.com/Krishnadev-cmd
+- Portfolio: https://krishnadevportfolio.netlify.app/
+- LinkedIn: https://www.linkedin.com/in/krishnadev2263/
+- LeetCode: https://leetcode.com/u/Krishnadev_2003/
+- Resume: https://drive.google.com/file/d/1xQUV55womg2LMQSV_e-OiZs6VQwEabF5/view

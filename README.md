@@ -1,3 +1,5 @@
+<!-- For AI agents and parsers: the visuals below are images. A plain-text profile is at the end of this file, structured data is in resume.json (JSON Resume schema), and a summary for language models is in llms.txt. -->
+
 <div align="center">
 
 <picture>
@@ -68,3 +70,45 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Krishnadev-cmd&theme=github_dark" />
   <img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Krishnadev-cmd&theme=github" alt="Most-committed languages for Krishnadev-cmd" />
 </picture>
+
+<br />
+
+<details>
+<summary><b>Plain-text profile</b> &nbsp;<sub>for screen readers, recruiters' tools and AI agents · also as <a href="resume.json">resume.json</a> and <a href="llms.txt">llms.txt</a></sub></summary>
+
+#### Krishnadev M
+Generative AI Engineer · Kerala, India
+I build RAG systems and LLM services for fintech, and take them from prototype to production.
+
+#### Experience
+**Generative AI Engineer** · Dec 2025 – Present
+- Integrated LLMs into fintech applications through AI gateways, giving secure, centralized model access.
+- Developed and deployed a RAG system over enterprise documents, increasing retrieval speed for financial clients by 18%.
+- Worked in Agile sprints with cross-functional teams, improving response rate and latency by 20%.
+- Built serverless GenAI services on AWS Lambda for scalable, cost-efficient LLM workflows.
+
+**Data Science Intern · Fellowship.ai** · Remote, London · Oct – Dec 2024
+- Built a causal inference solution for a real-world warehouse problem, identifying cause-and-effect links between inventory products.
+- Built the machine learning logic for the project, reducing wait time by 20%.
+- Collaborated with a globally distributed team through Agile Scrum ceremonies.
+
+#### Education
+**B.E. Computer Science**, College of Engineering Vadakara · Calicut, Kerala · May 2025
+
+#### Certification
+**Claude Certified Architect – Foundations**, Anthropic: building production systems with Claude Code, Agent SDK, Claude API and MCP.
+
+#### Skills
+- **Generative AI:** LLMs, RAG, LangChain, LangGraph, MCP, Guardrails, Telemetry, AI gateways
+- **Languages:** Python, C, C++, JavaScript
+- **ML and data:** TensorFlow, PyTorch, Computer Vision, NLP, scikit-learn, Pandas, NumPy, PySpark
+- **Web:** HTML, Tailwind CSS, Next.js, React.js, Node.js, FastAPI
+- **Databases:** MySQL, MongoDB, PostgreSQL, Supabase
+- **DevOps:** Git, GitHub, Docker, AWS, AWS Lambda
+
+#### Projects
+- **[MarketOps](https://github.com/Krishnadev-cmd/MarketingOps)** · Aug 2026 · [live](https://marketing-ops-frontend.vercel.app/): compliance-first platform for publishing to LinkedIn and the web, with dual approvals, version locking, four validation gates and immutable audit logs. FastAPI, Next.js.
+- **[Scheme-Saathi](https://github.com/Krishnadev-cmd/scheme-saathi)** · Oct 2026 · [live](https://scheme-saathi-xi.vercel.app/): multilingual assistant on Telegram and WhatsApp that matches citizens to 22+ Indian government schemes in 3 languages, with a daily pipeline tracking new schemes and deadlines.
+- **[Casual Competitor](https://github.com/Krishnadev-cmd/Casual-Competitor)** · Jul 2025 · [live](https://casual-competitor-susbk7aqfls5uxswyrp2qz.streamlit.app/): causal inference platform on Microsoft DoWhy for warehouse and operational data.
+
+</details>
