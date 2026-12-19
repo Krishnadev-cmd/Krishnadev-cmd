@@ -2,10 +2,12 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-  <img src="assets/hero-light.svg" width="100%" alt="Krishnadev M, Generative AI Engineer in Kerala, India. I build RAG systems and AI products, and take them from prototype to production." />
+  <img src="assets/hero-light.svg" width="100%" alt="Krishnadev M, Generative AI Engineer in Kerala, India. I build RAG systems and LLM services for fintech, and take them from prototype to production." />
 </picture>
 
-[GitHub](https://github.com/Krishnadev-cmd) &nbsp;·&nbsp; [Portfolio](https://krishnadevportfolio.netlify.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/krishnadev2263/) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/Krishnadev_2003/)
+[GitHub](https://github.com/Krishnadev-cmd) &nbsp;·&nbsp; [Portfolio](https://krishnadevportfolio.netlify.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/krishnadev2263/) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/Krishnadev_2003/) &nbsp;·&nbsp; [Resume](https://drive.google.com/file/d/1xQUV55womg2LMQSV_e-OiZs6VQwEabF5/view)
+
+<img src="https://img.shields.io/badge/Claude_Certified_Architect-Foundations-1C1C1C?style=for-the-badge&logo=claude&logoColor=D97757&labelColor=1C1C1C&color=B59A5F" alt="Claude Certified Architect, Foundations, from Anthropic" />
 
 </div>
 
@@ -13,7 +15,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg" />
-  <img src="assets/overview-light.svg" width="100%" alt="Generative AI Engineer since Dec 2025: built a RAG system that cut retrieval time for financial clients by 18%. Data Science Intern at Fellowship.ai, Oct to Dec 2024: causal inference that cut warehouse wait time by 20%. B.E. Computer Science, College of Engineering Vadakara, 2025, First Class with Distinction. Focus: agents and RAG with LangGraph, MCP, guardrails and telemetry." />
+  <img src="assets/overview-light.svg" width="100%" alt="Generative AI Engineer since Dec 2025: integrated LLMs into fintech apps through AI gateways, built a RAG system with 18% faster retrieval for financial clients, built serverless GenAI services on AWS Lambda, and improved response rate and latency by 20%. Data Science Intern at Fellowship.ai, Oct to Dec 2024: causal inference for a warehouse that cut wait time by 20%. B.E. Computer Science, College of Engineering Vadakara, May 2025. Claude Certified Architect, Foundations, from Anthropic, covering Claude Code, Agent SDK, Claude API and MCP." />
 </picture>
 
 <br /><br />
@@ -23,7 +25,7 @@
 <a href="https://marketing-ops-frontend.vercel.app/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/marketops-dark.svg" />
-    <img src="assets/marketops-light.svg" width="100%" alt="MarketOps: publish marketing content safely with dual approvals, version locks, four validation gates and an audit log. Built with FastAPI and Next.js." />
+    <img src="assets/marketops-light.svg" width="100%" alt="MarketOps: publish marketing content to LinkedIn and the web safely with dual approvals, version locks, four validation gates and an audit log. Built with FastAPI and Next.js." />
   </picture>
 </a>
 <sub>&nbsp;&nbsp;&nbsp;<a href="https://marketing-ops-frontend.vercel.app/">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/Krishnadev-cmd/MarketingOps">Source</a></sub>
@@ -31,7 +33,7 @@
 <a href="https://scheme-saathi-xi.vercel.app/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/scheme-saathi-dark.svg" />
-    <img src="assets/scheme-saathi-light.svg" width="100%" alt="Scheme-Saathi: a multilingual assistant that matches citizens to Indian government schemes. 22+ schemes in 3 languages." />
+    <img src="assets/scheme-saathi-light.svg" width="100%" alt="Scheme-Saathi: a multilingual assistant that matches citizens to Indian government schemes on Telegram and WhatsApp. 22+ schemes in 3 languages." />
   </picture>
 </a>
 <sub>&nbsp;&nbsp;&nbsp;<a href="https://scheme-saathi-xi.vercel.app/">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/Krishnadev-cmd/scheme-saathi">Source</a></sub>
@@ -50,8 +52,8 @@
 
 <!-- Commas in the icon list are written as %2C: srcset treats a bare comma as a separator, which loads only the first icon. -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cc%2Ccpp%2Cjs%2Chtml%2Cfastapi%2Cnextjs%2Creact%2Cnodejs%2Ctailwind%2Cpytorch%2Ctensorflow%2Csklearn%2Cpostgres%2Cmysql%2Cmongodb%2Csupabase%2Cdocker%2Caws%2Cgithub&perline=10&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=py%2Cc%2Ccpp%2Cjs%2Chtml%2Cfastapi%2Cnextjs%2Creact%2Cnodejs%2Ctailwind%2Cpytorch%2Ctensorflow%2Csklearn%2Cpostgres%2Cmysql%2Cmongodb%2Csupabase%2Cdocker%2Caws%2Cgithub&perline=10&theme=light" alt="Python, C, C++, JavaScript, HTML, FastAPI, Next.js, React, Node.js, Tailwind CSS, PyTorch, TensorFlow, scikit-learn, PostgreSQL, MySQL, MongoDB, Supabase, Docker, AWS, GitHub" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cc%2Ccpp%2Cjs%2Chtml%2Cfastapi%2Cnextjs%2Creact%2Cnodejs%2Ctailwind%2Cpytorch%2Ctensorflow%2Csklearn%2Cpostgres%2Cmysql%2Cmongodb%2Csupabase%2Cdocker%2Caws%2Cgit%2Cgithub&perline=10&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=py%2Cc%2Ccpp%2Cjs%2Chtml%2Cfastapi%2Cnextjs%2Creact%2Cnodejs%2Ctailwind%2Cpytorch%2Ctensorflow%2Csklearn%2Cpostgres%2Cmysql%2Cmongodb%2Csupabase%2Cdocker%2Caws%2Cgit%2Cgithub&perline=10&theme=light" alt="Python, C, C++, JavaScript, HTML, FastAPI, Next.js, React, Node.js, Tailwind CSS, PyTorch, TensorFlow, scikit-learn, PostgreSQL, MySQL, MongoDB, Supabase, Docker, AWS, Git, GitHub" />
 </picture>
 
 <br />
